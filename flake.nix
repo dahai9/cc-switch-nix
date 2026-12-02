@@ -21,15 +21,15 @@
 
       # sha256 hashes for each arch's .deb
       debHashes = {
-        "x86_64" = "sha256-XoPinKt2EGNx0Nxuw1sV+UF0uH3HT8ggN/YIpibKcFY=";
-        "arm64"  = "sha256-yZ3zzYnZ6qXUfoUxY/jhKF7sxpLZXbOtATj25vQfMR8=";
+        "x86_64" = "sha256-uTXqmr4D54mmqIjBbbcUN9EmbP6BicDINy5oqfAQ3YU=";
+        "arm64"  = "sha256-KJgdv8SaUuLxB8V5uPdvRJwjAuZTBwdxVKKbMp1OpBE=";
       };
 
       mkPackage = pkgs:
         let
           inherit (pkgs) lib stdenv;
           arch = systemArchMap.${stdenv.hostPlatform.system};
-          version = "4.0.45";
+          version = "4.0.47";
         in
         stdenv.mkDerivation {
           pname = "cc-switch";
